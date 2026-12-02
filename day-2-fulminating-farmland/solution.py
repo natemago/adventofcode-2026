@@ -14,14 +14,6 @@ wpidx = {
 
 
 def part1(program):
-    wpidx = {
-        'r': 0,
-        'o': 1,
-        'y': 2,
-        'g': 3,
-        'b': 4,
-        'v': 5,
-    }
     pos = 0
     for p in program:
         x = (wpidx[p] - pos % 6) % 6
