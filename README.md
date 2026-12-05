@@ -5,3 +5,5 @@ Advent of Code solutions for 2026
 - [Day 2 - Fulminating Farmland :robot: :house_with_garden:](./day-2-fulminating-farmland)
 - [Day 3 - Foggy Forest :evergreen_tree: :evergreen_tree:](./day-3-foggy-forest)
 - [Day 4 - Perilous Pier :package: :receipt:](./day-4-perilous-pier)
+- [Day 5 - Rhytmic Factory :keyboard: :stew:](./day-5-rhytmic-factory)
+
