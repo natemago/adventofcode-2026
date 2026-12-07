@@ -6,4 +6,4 @@ Advent of Code solutions for 2026
 - [Day 3 - Foggy Forest :evergreen_tree: :evergreen_tree:](./day-3-foggy-forest)
 - [Day 4 - Perilous Pier :package: :receipt:](./day-4-perilous-pier)
 - [Day 5 - Rhytmic Factory :keyboard: :stew:](./day-5-rhytmic-factory)
-
+- [Day 6 - Obscured Airfield :airplane: :bulb:](./day-6-obscured-airfield)
