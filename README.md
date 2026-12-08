@@ -8,3 +8,4 @@ Advent of Code solutions for 2026
 - [Day 5 - Rhytmic Factory :keyboard: :stew:](./day-5-rhytmic-factory)
 - [Day 6 - Obscured Airfield :airplane: :bulb:](./day-6-obscured-airfield)
 - [Day 7 - Lava Flows :volcano: :construction:](./day-7-lava-flows)
+- [Day 8 - Word Pass :lock: :key:](./day-8-word-pass)
